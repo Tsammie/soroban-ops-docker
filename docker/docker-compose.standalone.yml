@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   stellar-standalone:
-    image: stellar/quickstart:latest
+    image: stellar/quickstart:v638-b1076.1-latest
     container_name: soroban_ops_node
     command: ["--standalone", "--enable-soroban-rpc"]
     ports:
